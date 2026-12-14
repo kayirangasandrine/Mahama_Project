@@ -1,0 +1,5 @@
+/* Exercise 10: Dark Mode */
+body.dark {
+  background: #1a1a1a;
+  color: white;
+}
